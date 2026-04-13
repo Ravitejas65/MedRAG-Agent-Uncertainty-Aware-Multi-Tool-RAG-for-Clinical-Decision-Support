@@ -1,0 +1,41 @@
+# Core LLM & Agent frameworks
+anthropic>=0.25.0
+langgraph>=0.1.0
+langchain>=0.2.0
+langchain-anthropic>=0.1.0
+langchain-community>=0.2.0
+crewai>=0.28.0
+
+# RAG & Embeddings
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+rank-bm25>=0.2.2
+tiktoken>=0.7.0
+
+# Biomedical data access
+biopython>=1.83
+requests>=2.31.0
+
+# Document processing
+pypdf>=4.0.0
+
+# Evaluation
+ragas>=0.1.9
+datasets>=2.19.0
+scikit-learn>=1.4.0
+
+# Utilities
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+typer>=0.12.0
+
+# Notebooks
+jupyter>=1.0.0
+matplotlib>=3.8.0
+pandas>=2.2.0
+seaborn>=0.13.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
